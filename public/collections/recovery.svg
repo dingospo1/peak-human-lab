@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#F6F7F8"/>
+  <!-- Warm wave/heat lines for Recovery (sauna) -->
+  <g transform="translate(300,300)" opacity="0.12" fill="none" stroke="#0B0B0C" stroke-width="6" stroke-linecap="round">
+    <path d="M-60,-80 C-60,-60 -40,-40 -40,-20 C-40,0 -60,20 -60,40 C-60,60 -40,80 -40,100"/>
+    <path d="M-10,-80 C-10,-60 10,-40 10,-20 C10,0 -10,20 -10,40 C-10,60 10,80 10,100"/>
+    <path d="M40,-80 C40,-60 60,-40 60,-20 C60,0 40,20 40,40 C40,60 60,80 60,100"/>
+  </g>
+</svg>

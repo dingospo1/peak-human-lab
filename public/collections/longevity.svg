@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#F6F7F8"/>
+  <!-- Infinity/DNA-like symbol for Longevity -->
+  <g transform="translate(300,300)" opacity="0.12" fill="none" stroke="#0B0B0C" stroke-width="6" stroke-linecap="round">
+    <path d="M-100,0 C-100,-60 -40,-60 0,0 C40,60 100,60 100,0 C100,-60 40,-60 0,0 C-40,60 -100,60 -100,0 Z"/>
+  </g>
+</svg>

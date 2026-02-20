@@ -1,65 +1,78 @@
-import Image from "next/image";
+import HeroSection from "@/components/HeroSection";
+import MethodSection from "@/components/MethodSection";
+import FourPillars from "@/components/FourPillars";
+import CatalogProductGrid from "@/components/CatalogProductGrid";
+import { getAllProducts } from "@/data/catalog";
+import Link from "next/link";
 
 export default function Home() {
+  const allProducts = getAllProducts();
+  const bestsellers = allProducts.slice(0, 8);
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+    <>
+      <HeroSection />
+      <MethodSection />
+      <FourPillars />
+
+      {/* Bestsellers Section */}
+      <section className="py-16 md:py-20">
+        <div className="max-w-[1650px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+          <div className="flex items-end justify-between mb-10">
+            <div>
+              <p className="text-xs uppercase tracking-widest text-text-secondary mb-3">
+                Most Popular
+              </p>
+              <h2 className="text-3xl md:text-4xl font-semibold tracking-tight">
+                Bestsellers
+              </h2>
+            </div>
+            <Link
+              href="/products"
+              className="text-sm text-text-secondary hover:text-text-primary transition-colors hidden sm:block"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              View All &rarr;
+            </Link>
+          </div>
+          {bestsellers.length > 0 ? (
+            <CatalogProductGrid products={bestsellers} />
+          ) : (
+            <div className="text-center py-16">
+              <p className="text-text-secondary">No products available.</p>
+            </div>
+          )}
+          <div className="mt-8 text-center sm:hidden">
+            <Link
+              href="/products"
+              className="text-sm text-text-secondary hover:text-text-primary transition-colors"
             >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+              View All &rarr;
+            </Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Wellbeing Zone CTA */}
+      <section className="py-16 md:py-20">
+        <div className="max-w-[1650px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
+          <div className="bg-zinc-100 rounded-2xl p-10 md:p-16 text-center">
+            <p className="text-xs uppercase tracking-widest text-text-secondary mb-3">
+              Personalised Wellbeing
+            </p>
+            <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-4">
+              Translate your body&apos;s data into a personalised plan
+            </h2>
+            <p className="text-text-secondary max-w-xl mx-auto mb-8">
+              Take our wellbeing quiz and get personalised product
+              recommendations tailored to your unique biology and goals.
+            </p>
+            <button className="bg-bg-dark text-text-light px-8 py-3.5 rounded-full text-sm font-medium hover:bg-accent-hover transition-colors">
+              Take the Quiz
+            </button>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+    </>
   );
 }

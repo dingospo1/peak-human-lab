@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#F7F5F0"/>
+  <ellipse cx="400" cy="440" rx="200" ry="60" fill="#C4D8E8"/>
+  <rect x="220" y="280" width="360" height="160" rx="20" fill="#E8E4DC"/>
+  <rect x="220" y="280" width="360" height="160" rx="20" fill="#D4E4F0" opacity="0.5"/>
+  <path d="M240 440 Q400 480 560 440 L560 380 Q400 420 240 380 Z" fill="#B8D4E8" opacity="0.4"/>
+  <circle cx="320" cy="360" r="6" fill="#A0C4DC" opacity="0.6"/>
+  <circle cx="380" cy="340" r="4" fill="#A0C4DC" opacity="0.5"/>
+  <circle cx="440" cy="370" r="5" fill="#A0C4DC" opacity="0.6"/>
+  <circle cx="490" cy="350" r="4" fill="#A0C4DC" opacity="0.4"/>
+  <text x="400" y="580" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#9B9588" letter-spacing="3">ICE BATH</text>
+</svg>

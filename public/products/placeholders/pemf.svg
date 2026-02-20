@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#F7F5F0"/>
+  <rect x="200" y="300" width="400" height="200" rx="24" fill="#E8E4DC"/>
+  <rect x="220" y="320" width="360" height="160" rx="16" fill="#DDD8CE"/>
+  <circle cx="300" cy="400" r="30" fill="none" stroke="#B8B2A6" stroke-width="2"/>
+  <circle cx="300" cy="400" r="18" fill="none" stroke="#B8B2A6" stroke-width="2"/>
+  <circle cx="300" cy="400" r="6" fill="#B8B2A6"/>
+  <path d="M380 370 Q420 350 460 370 Q500 390 540 370" fill="none" stroke="#B8B2A6" stroke-width="2.5"/>
+  <path d="M380 400 Q420 380 460 400 Q500 420 540 400" fill="none" stroke="#C4BFB5" stroke-width="2"/>
+  <path d="M380 430 Q420 410 460 430 Q500 450 540 430" fill="none" stroke="#D0CBC2" stroke-width="1.5"/>
+  <text x="400" y="580" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#9B9588" letter-spacing="3">PEMF</text>
+</svg>

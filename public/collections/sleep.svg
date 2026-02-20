@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#F6F7F8"/>
+  <!-- Crescent moon for Sleep -->
+  <g transform="translate(300,280)" opacity="0.12">
+    <path d="M40,-100 A90,90 0 1,0 40,100 A70,70 0 1,1 40,-100 Z" fill="#0B0B0C"/>
+  </g>
+</svg>
